@@ -1,0 +1,168 @@
+/*
+Theme Name: Koombaah
+Author: Koombaah
+Description: Tema block untuk situs Koombaah. Mengikuti DESIGN.md Koombaah.
+Version: 0.2.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GPL v2 or later
+Text Domain: koombaah
+*/
+
+/* ---------- Dasar ---------- */
+
+/* Fokus keyboard yang jelas di semua elemen interaktif */
+:focus-visible {
+	outline: 3px solid var(--wp--preset--color--primary-dark);
+	outline-offset: 2px;
+}
+
+/* Target sentuh minimal 48px untuk tombol */
+.wp-element-button,
+.wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+}
+
+/* ---------- Tombol sekunder (outline) ---------- */
+
+body .wp-block-button.is-style-outline > .wp-block-button__link:not(.has-text-color) {
+	color: var(--wp--preset--color--primary-dark);
+}
+
+body .wp-block-button.is-style-outline > .wp-block-button__link {
+	border: 2px solid var(--wp--preset--color--primary-dark);
+}
+
+body .wp-block-button.is-style-outline > .wp-block-button__link:hover {
+	background-color: var(--wp--preset--color--surface);
+}
+
+/* ---------- Header dan footer ---------- */
+
+header.wp-block-template-part {
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+	border-bottom: 1px solid var(--wp--custom--color--line);
+}
+
+footer.wp-block-template-part {
+	padding-top: 2rem;
+	padding-bottom: 2rem;
+	margin-top: 3rem;
+	border-top: 1px solid var(--wp--custom--color--line);
+}
+
+/* ---------- Bagian halaman ---------- */
+
+.koombaah-hero {
+	padding: 3rem 2rem;
+	border-radius: var(--wp--custom--radius--card);
+	border: 1px solid var(--wp--custom--color--line);
+	margin-top: 2rem;
+}
+
+.koombaah-section {
+	margin-top: 3rem;
+}
+
+@media (min-width: 782px) {
+	.koombaah-hero {
+		padding: 4.5rem 3rem;
+	}
+}
+
+/* ---------- Kartu ---------- */
+
+.koombaah-card {
+	box-sizing: border-box;
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid var(--wp--custom--color--line);
+	border-radius: var(--wp--custom--radius--card);
+	padding: 20px;
+}
+
+/* ---------- Angka KPI ---------- */
+
+.koombaah-kpi {
+	font-size: var(--wp--preset--font-size--xx-large);
+	font-weight: 700;
+	line-height: 1.2;
+	font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Kolom isian ---------- */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="search"],
+input[type="url"],
+textarea,
+select {
+	min-height: 48px;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid var(--wp--preset--color--muted);
+	border-radius: var(--wp--custom--radius--field);
+	font: inherit;
+	color: var(--wp--preset--color--contrast);
+	background-color: var(--wp--preset--color--base);
+}
+
+/* ---------- Tabel ---------- */
+
+.wp-block-table th,
+.wp-block-table td {
+	border: 0;
+	border-bottom: 1px solid var(--wp--custom--color--line);
+	padding: 0.75rem;
+	text-align: left;
+}
+
+.wp-block-table th {
+	color: var(--wp--preset--color--muted);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+}
+
+.wp-block-table tbody tr:hover td {
+	background-color: var(--wp--preset--color--surface);
+}
+
+/* ---------- Status: lencana dan peringatan ----------
+   Selalu sertakan ikon atau teks status, jangan hanya warna. */
+
+.koombaah-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.375rem;
+	padding: 0.25rem 0.75rem;
+	border-radius: 999px;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+}
+
+.koombaah-badge--success {
+	color: var(--wp--custom--color--success);
+	background-color: var(--wp--custom--color--success-bg);
+}
+
+.koombaah-badge--warning {
+	color: var(--wp--custom--color--warning);
+	background-color: var(--wp--custom--color--warning-bg);
+}
+
+.koombaah-badge--danger {
+	color: var(--wp--custom--color--danger);
+	background-color: var(--wp--custom--color--danger-bg);
+}
+
+.koombaah-alert {
+	padding: 1rem 1.25rem;
+	color: var(--wp--custom--color--danger);
+	background-color: var(--wp--custom--color--danger-bg);
+	border-left: 4px solid var(--wp--custom--color--danger);
+	border-radius: var(--wp--custom--radius--field);
+}
